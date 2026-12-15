@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f7fb;
+  --foreground: #0f172a;
+  --font-geist-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-geist-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background: #f6f7fb;
+  color: #0f172a;
+  font-family: var(--font-geist-sans);
+  overscroll-behavior-y: contain;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+  margin: 0 !important;
+  font-size: 0.92em;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.katex-display::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes boardLaserScan {
+  0% {
+    top: 4%;
+  }
+  50% {
+    top: 90%;
+  }
+  100% {
+    top: 4%;
+  }
+}
+
+.animate-laser-scan {
+  animation: boardLaserScan 1.9s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ease-origin {
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}

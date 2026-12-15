@@ -1,0 +1,9 @@
+﻿node_modules/
+.next/
+.vercel/
+.gradle/
+.idea/
+build/
+.env*
+local.properties
+*.apk
